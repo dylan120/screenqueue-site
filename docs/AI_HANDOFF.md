@@ -13,13 +13,19 @@
 
 ## 外部部署状态
 
-- 正式远端目标：`https://github.com/dylan120/screenqueue-site`。
-- 尚未核对远端是否存在、仓库可见性、PR、Pages 或公开 URL；这些外部动作必须完成身份、历史、公开披露和授权门禁后执行。
+- 正式 Public 仓库：`https://github.com/dylan120/screenqueue-site`；默认分支 `main`。
+- PR：`https://github.com/dylan120/screenqueue-site/pull/1`；合并提交 `c568602b07750541256507d5faa1b7571d74732b`。
+- GitHub Pages 使用 `main` 根目录的 legacy branch source，HTTPS 强制开启；2026-08-12 验证部署状态为 `built`。
+- 匿名 HTTPS 验证均返回 200：
+  - 产品页：`https://dylan120.github.io/screenqueue-site/`
+  - 隐私页：`https://dylan120.github.io/screenqueue-site/privacy/`
+  - 支持页：`https://dylan120.github.io/screenqueue-site/support/`
 
 ## 未覆盖风险
 
 - 隐私政策按当前 P0 二进制事实准备，不替代适用法域的法律意见。
-- 尚未进行线上匿名 HTTPS、移动端／桌面端和公开源代码泄露验收。
+- 已完成公开源码凭据／私钥／本地绝对路径／占位文本扫描；未发现泄露，README 的 `localhost` 仅用于本地预览。
+- 尚未完成多浏览器与真实移动设备的线上视觉人工验收。
 
 ## 建议 PR
 
